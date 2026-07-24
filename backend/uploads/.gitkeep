@@ -1,0 +1,3 @@
+# This directory stores uploaded shop and product images.
+# It is served statically by the backend at /uploads/filename.jpg
+# Do NOT commit actual images to git — add /uploads/* to .gitignore
