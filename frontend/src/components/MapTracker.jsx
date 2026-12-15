@@ -4,7 +4,9 @@ import 'leaflet/dist/leaflet.css';
 import L from 'leaflet';
 import { io } from 'socket.io-client';
 
-const SOCKET_URL = 'http://localhost:5000';
+const SOCKET_URL =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? window.location.origin : 'http://localhost:5000');
 
 // Fix leaflet default icon issue (required for Leaflet + React)
 delete L.Icon.Default.prototype._getIconUrl;
